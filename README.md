@@ -1,4 +1,4 @@
-# leetcode-dsa-solutions 🚀
+# DSA LEETCODE SOLUTIONS 🚀
 
 This repository contains my structured collection of **LeetCode problem-solving across core DSA topics**, with a focus on pattern recognition, optimized approaches, and interview readiness.
 
