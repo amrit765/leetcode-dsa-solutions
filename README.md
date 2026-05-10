@@ -1,6 +1,6 @@
-# DSA LEETCODE SOLUTIONS 🚀
+# LEETCODE DSA SOLUTIONS 🚀
 
-This repository contains my structured collection of **LeetCode problem-solving across core DSA topics**, with a focus on pattern recognition, optimized approaches, and interview readiness.
+This repository contains my structured collection of **LeetCode problem-solving across DSA topics**, with a focus on pattern recognition, optimized approaches, and interview readiness.
 
 ---
 
@@ -27,7 +27,7 @@ This repository contains my structured collection of **LeetCode problem-solving 
 ### I follow a **pattern-oriented problem-solving approach**:
 
 * 🧠 Understanding the **underlying pattern** behind each problem
-* 💻 Writing **clean and optimized Java solutions**
+* 💻 Writing **clean and optimized Java solutions** with logic and ddy run
 * 🔍 Analyzing **time and space complexity**
 * 📊 Categorizing problems by **difficulty (Easy / Medium / Hard)**
 * 🔁 Revisiting problems to strengthen retention
